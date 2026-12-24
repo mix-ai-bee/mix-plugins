@@ -1,0 +1,22 @@
+{
+  "name": "mix-plugins",
+  "owner": { "name": "mix" },
+  "description": "Плагины для Claude на русском: живой код, поиск вместо догадок, ответы без лишней вежливости",
+  "plugins": [
+    {
+      "name": "human-code",
+      "source": "./plugins/human-code",
+      "description": "Код, интерфейсы и идеи как у живого разработчика"
+    },
+    {
+      "name": "game-search",
+      "source": "./plugins/game-search",
+      "description": "Ищет ответы про игры и всё остальное, а не выдумывает"
+    },
+    {
+      "name": "no-polite",
+      "source": "./plugins/no-polite",
+      "description": "Отвечает сразу по делу, без похвалы и извинений"
+    }
+  ]
+}
